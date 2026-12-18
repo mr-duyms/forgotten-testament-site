@@ -3,23 +3,32 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>First-Age Action Platformer — Official Showcase & Press Kit</title>
+  <title>Project Forgotten Testament — First-Age 3D Action-Platformer</title>
+  <meta name="description" content="Official development chronicle, 17-zone World Atlas, concept art, and UE 5.9 progress devlog for Project Forgotten Testament — an original commercial pre-Flood 3D action-platformer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a href="#top" class="brand">
-        <span class="brand-sigil"></span>
+        <svg class="brand-emblem" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M7 29V18a11 11 0 0 1 22 0v11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M4 29h28" stroke="#996327" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="18" cy="14" r="3.4" fill="#2c5b43"/>
+          <path d="M18 6v3M10.5 9.5l2.1 2.1M25.5 9.5l-2.1 2.1" stroke="#996327" stroke-width="2" stroke-linecap="round"/>
+        </svg>
         <span>Forgotten Testament</span>
       </a>
-      <nav class="nav">
-        <a href="#pillars">Gameplay & Flow</a>
-        <a href="#atlas">17-Zone World Atlas</a>
-        <a href="#cast">Cast & Personas</a>
-        <a href="#gallery">Devlog Gallery</a>
-        <a href="#facts">Press Fact Sheet</a>
-        <a href="codex/">Lore Codex</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#devlog">Progress Devlog</a>
+        <a href="#atlas">17-Zone Atlas</a>
+        <a href="#cast">Cast &amp; Bestiary</a>
+        <a href="#pillars">Gameplay</a>
+        <a href="#facts">Fact Sheet</a>
+        <a href="codex/" class="nav-codex">Lore Codex</a>
         <a href="https://github.com/mr-duyms/forgotten-testament-site" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
@@ -29,66 +38,71 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <span class="eyebrow">UE 5.9 Vertical Slice • Magic-Tech Action-Platformer</span>
-          <h1>Momentum Through a Dying First Age.</h1>
+          <span class="eyebrow">Unreal Engine 5.9 &bull; Original Pre-Flood 3D Platformer</span>
+          <h1>A Sun-Warmed First Age Before the Waters Rise.</h1>
           <p class="lead">
-            Leap across giant coastal sea-stacks, climb carved bronze precipices, ride anti-gravity Skimmers over crimson magma canyons,
-            and carry a wounded Watchman sealed inside a cedar-and-bronze Wayfinder-Lantern before the waters rise.
+            Free-climb 300-meter Giant Cedars with the Canopy Chime-Hook, leap coastal sea-stacks, ride anti-gravity Skimmers over basalt canyons, and carry a wounded Watchman inside a cedar-and-ceramic lantern across 17 connected regions.
           </p>
           <div class="cta-row">
-            <a href="#atlas" class="btn btn-primary">Explore All 17 Regions</a>
-            <a href="codex/" class="btn btn-ghost">Read the Lore Codex</a>
-            <a href="#gallery" class="btn btn-ghost">Inspect UE 5.9 Devlog</a>
+            <a href="#devlog" class="btn btn-primary">Browse Progress Devlog</a>
+            <a href="codex/" class="btn btn-forest">Open Lore Codex</a>
+            <a href="#atlas" class="btn btn-secondary">Explore 17-Zone Atlas</a>
           </div>
           <div class="stats-bar">
             <div class="stat"><strong>17</strong><span>Connected Zones</span></div>
             <div class="stat"><strong>100</strong><span>Divine Grace</span></div>
             <div class="stat"><strong>2,000</strong><span>Watcher Relics</span></div>
-            <div class="stat"><strong>4</strong><span>Multi-Phase Bosses</span></div>
+            <div class="stat"><strong>4</strong><span>Boss Sequences</span></div>
           </div>
         </div>
         <figure class="hero-frame">
-          <img src="assets/world_atlas_ui.png" alt="UE 5.9 in-engine 17-Region World Atlas, Flow Chain badge, and Live Sidekick Banter HUD" />
-          <figcaption>In-engine UE 5.9 capture — live World Atlas overlay, x7 Flow Chain badge, and Sidekick Slate banter HUD running at 97 FPS.</figcaption>
+          <div
+            class="zoomable"
+            data-lightbox-src="assets/devlog/hero_cradle_sunlit.jpg"
+            data-lightbox-title="Cradle Isle — Stylized UE 5.9 Art Pass"
+            data-lightbox-caption="50k Hero rigged with the Canopy Chime-Hook, dorsal Sidekick lantern, carved Waystone checkpoint, and Sanctuary Gate arch on Cradle Isle."
+          >
+            <img src="assets/devlog/hero_cradle_sunlit.jpg" alt="Hero standing beside a Waystone and Sanctuary Arch on sunlit Cradle Isle in UE 5.9" />
+            <span class="zoom-badge">Click to inspect</span>
+          </div>
+          <figcaption>
+            <strong>Latest UE 5.9 Cradle Isle Capture:</strong> Stylized Hero mesh, dorsal Sidekick lantern, Canopy Chime-Hook, Waystone, and carved Sanctuary Archway.
+          </figcaption>
         </figure>
       </div>
     </section>
 
-    <section id="pillars">
+    <section id="devlog" class="devlog-band">
       <div class="wrap">
         <div class="section-head">
-          <h2>Built Around Crisp Controls & Invisible Flow State</h2>
-          <p>Zero stiff auto-aim crutches or bloated RPG menus — tactile double-jumps, coyote frames, buffered swings, musical pitch-escalating combat chains, and pure Magic-Tech world design.</p>
+          <div class="section-head-copy">
+            <span class="section-kicker">Development Chronicle</span>
+            <h2>Progress Posts &amp; Art Milestones</h2>
+            <p>From greybox momentum gyms and automated playtest bots to full stylized Cradle Isle beaches, Act I Giant Cedars, and locked character sheets.</p>
+          </div>
+          <div id="devlog-filters" class="filter-row" role="group" aria-label="Filter progress posts">
+            <button class="filter-btn active" data-devlog-cat="All">All Updates (6)</button>
+            <button class="filter-btn" data-devlog-cat="Environment & Art">Environment &amp; Art</button>
+            <button class="filter-btn" data-devlog-cat="Characters & Enemies">Characters &amp; Enemies</button>
+            <button class="filter-btn" data-devlog-cat="Gameplay & Systems">Gameplay &amp; Systems</button>
+          </div>
         </div>
-        <div class="cards-3">
-          <article class="card">
-            <span class="tag">Locomotion & Traversal</span>
-            <h3>Fluid Momentum Toolkit</h3>
-            <p>Instant run acceleration, asymmetric fall gravity with apex hang-time, crouch-vault Long-Jumps, wall ledge-grabbing, bounce updrafts, and timed crumbling causeways.</p>
-          </article>
-          <article class="card">
-            <span class="tag">Three-Grace Resonance</span>
-            <h3>Swift • Might • Radiant</h3>
-            <p>Channel living Grace Wells: Swift bursts into long-stride sprints, Might shatters armored Magic-Tech bronze suits in one blow, and Radiant locks celestial bolts onto distant foes.</p>
-          </article>
-          <article class="card">
-            <span class="tag">Flow State Director</span>
-            <h3>No Mob Dogpiles</h3>
-            <p>Finite Attack Tokens force un-tokened spirits to circle-strafe rather than blindside the camera. Hits trigger crisp hitstop, rising harmonic pitch, and dynamic Sidekick callouts.</p>
-          </article>
-        </div>
+        <div id="devlog-feed" class="devlog-feed"></div>
       </div>
     </section>
 
     <section id="atlas">
       <div class="wrap">
         <div class="section-head">
-          <h2>Seamless First-Age World Atlas (Acts I–IV)</h2>
-          <p>From the sunlit tutorial sea-stacks of Cradle Isle all the way up the Cloud Spire citadel above storm height — explore every region below or inspect the cartographer's top-down atlas.</p>
+          <div class="section-head-copy">
+            <span class="section-kicker">World Cartography (Prologue &amp; Acts I–IV)</span>
+            <h2>Seamless 17-Zone First-Age World Atlas</h2>
+            <p>Every open corridor radiates outward from three hubs — The First Vale, Stonehearth Crossing, and Highwatch Refuge — up to the floating Cloud Spire.</p>
+          </div>
         </div>
         <div class="atlas-layout">
           <div>
-            <div class="filter-row">
+            <div class="filter-row" role="group" aria-label="Filter atlas by act">
               <button class="filter-btn active" data-act="All">All (17)</button>
               <button class="filter-btn" data-act="Prologue">Prologue</button>
               <button class="filter-btn" data-act="Act I">Act I</button>
@@ -100,102 +114,199 @@
           </div>
           <div>
             <div id="atlas-detail" class="atlas-detail"></div>
-            <img class="atlas-map-img" src="assets/world_map_atlas.png" alt="First-Age Detailed Top-Down World Atlas Cartography" />
+            <div class="map-panel">
+              <div class="map-toggle">
+                <strong id="map-view-label">Painted World Map (Prologue to Cloud Spire)</strong>
+                <div class="map-toggle-btns">
+                  <button type="button" class="map-toggle-btn active" data-map-mode="painted">Painted Map</button>
+                  <button type="button" class="map-toggle-btn" data-map-mode="blueprint">Cartographer Blueprint</button>
+                </div>
+              </div>
+              <div
+                id="atlas-map-zoom"
+                class="zoomable"
+                data-lightbox-src="assets/devlog/world_map_painted.jpg"
+                data-lightbox-title="First-Age Painted World Map (17 Connected Regions)"
+                data-lightbox-caption="Top-down painted view showing Cradle Isle at bottom-left, The First Vale, Giant Cedar Woods, Stonehearth Crossing, Highwatch Refuge, and the Cloud Spire summit."
+              >
+                <img id="atlas-map-img" class="atlas-map-img" src="assets/devlog/world_map_painted.jpg" alt="Painted top-down world map of all 17 regions from Cradle Isle to Cloud Spire" />
+                <span class="zoom-badge">Zoom map</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="cast">
+    <section id="cast" class="band-alt">
       <div class="wrap">
         <div class="section-head">
-          <h2>Cast & Voice Personas</h2>
-          <p>Grounded human warmth balanced against ancient First-Age gravity — mute Hero physical acting paired with dry, fast-paced Sidekick banter and steadfast village mentors.</p>
+          <div class="section-head-copy">
+            <span class="section-kicker">Locked Art &amp; Bestiary</span>
+            <h2>Cast, Signature Gear &amp; Pre-Flood Creatures</h2>
+            <p>Grounded human warmth paired with an ancient, mouthy Wayfinder-Lantern and stylized Magic-Tech foes built for clean single-hit combat clarity.</p>
+          </div>
+        </div>
+        <div class="cast-grid">
+          <article class="cast-card">
+            <div
+              class="cast-media zoomable"
+              data-lightbox-src="assets/devlog/concept_hero_v20.jpg"
+              data-lightbox-title="Hero — Locked Turnaround (v20)"
+              data-lightbox-caption="5-head lean athletic V-taper, long Firstborn ears with bronze ear cuff, terracotta climbing tunic, and dorsal bronze ring for Sidekick."
+            >
+              <img src="assets/devlog/concept_hero_v20.jpg" alt="Hero 4-view turnaround concept art" />
+              <span class="zoom-badge">View sheet</span>
+            </div>
+            <div class="cast-body">
+              <span class="tag">Protagonist &bull; Mute in Game 1</span>
+              <h3>Hero (High-Canopy Runner)</h3>
+              <p>Free-climber of The First Vale who speaks zero dialogue lines — acting through steady gaze, slight brow shifts, and decisive action.</p>
+            </div>
+          </article>
+
+          <article class="cast-card">
+            <div
+              class="cast-media zoomable"
+              data-lightbox-src="assets/devlog/concept_sidekick_v08.jpg"
+              data-lightbox-title="Sidekick — Wayfinder-Lantern Turnaround (v08)"
+              data-lightbox-caption="Wounded loyal Watchman sealed inside a boy's cobbled ceramic lantern with carved cedar limbs and a knotted teal scarf."
+            >
+              <img src="assets/devlog/concept_sidekick_v08.jpg" alt="Sidekick lantern companion turnaround concept art" />
+              <span class="zoom-badge">View sheet</span>
+            </div>
+            <div class="cast-body">
+              <span class="tag">Wayfinder Companion</span>
+              <h3>Sidekick (Lantern Watchman)</h3>
+              <p>A theatrical celestial officer crammed into a village boy's handmade lantern — carrying both halves of the duo's banter and sensing Grace.</p>
+            </div>
+          </article>
+
+          <article class="cast-card">
+            <div
+              class="cast-media zoomable"
+              data-lightbox-src="assets/devlog/concept_love_interest.jpg"
+              data-lightbox-title="Vale Herbalist — Turnaround Concept"
+              data-lightbox-caption="Medium-eared partial Firstborn herbalist and Relic-mender anchoring The First Vale hub."
+            >
+              <img src="assets/devlog/concept_love_interest.jpg" alt="Vale Herbalist turnaround concept art" />
+              <span class="zoom-badge">View sheet</span>
+            </div>
+            <div class="cast-body">
+              <span class="tag">The First Vale Hub</span>
+              <h3>Vale Herbalist &amp; Relic-Mender</h3>
+              <p>Tends the Ancient Life-Herb garden, mends recovered Watcher Relics without taint, and reads mute Hero without a word spoken.</p>
+            </div>
+          </article>
+
+          <article class="cast-card">
+            <div
+              class="cast-media zoomable"
+              data-lightbox-src="assets/devlog/concept_chime_hook.jpg"
+              data-lightbox-title="The Canopy Chime-Hook — Hero Signature Tool"
+              data-lightbox-caption="Asymmetric hammered-bronze climber's hook-mallet inlaid with Younger Brother's pale alabaster wind-whistle stone."
+            >
+              <img src="assets/devlog/concept_chime_hook.jpg" alt="Canopy Chime-Hook 3-view prop turnaround" />
+              <span class="zoom-badge">View sheet</span>
+            </div>
+            <div class="cast-body">
+              <span class="tag">Signature Tool &amp; Melee</span>
+              <h3>The Canopy Chime-Hook</h3>
+              <p>Designed first as a Giant-Cedar climbing mallet; rings like a warm alabaster wind-flute on wide sweeps and shatters bronze armor on slams.</p>
+            </div>
+          </article>
+
+          <article class="cast-card">
+            <div
+              class="cast-media zoomable"
+              data-lightbox-src="assets/devlog/concept_fairy_tandem.jpg"
+              data-lightbox-title="Loyal vs. Corrupted Fairy-Kin Tandem"
+              data-lightbox-caption="Bright wing-eared Loyal Fairy-Kin beside her amber-corrupted, bronze-collared cousin — clear visual contrast at a glance."
+            >
+              <img src="assets/devlog/concept_fairy_tandem.jpg" alt="Loyal and Corrupted Fairy-Kin side by side concept art" />
+              <span class="zoom-badge">View sheet</span>
+            </div>
+            <div class="cast-body">
+              <span class="tag">Spirit Ecology</span>
+              <h3>Loyal &amp; Corrupted Fairy-Kin</h3>
+              <p>Buoyant Garden Sprites tend First Vale herbs, while Fading Grace twists their wild cousins into collared, ground-bound 1-hit skirmishers.</p>
+            </div>
+          </article>
+
+          <article class="cast-card">
+            <div
+              class="cast-media zoomable"
+              data-lightbox-src="assets/devlog/concept_tier2_suit.jpg"
+              data-lightbox-title="Tier 2 Bronze Automaton — Pilot & Suit Turnaround"
+              data-lightbox-caption="2-hit armored construct: Strike 1 shatters the carved stone-and-bronze shell, ejecting the Tier 1 spirit inside for Strike 2."
+            >
+              <img src="assets/devlog/concept_tier2_suit.jpg" alt="Tier 2 armored construct turnaround concept art" />
+              <span class="zoom-badge">View sheet</span>
+            </div>
+            <div class="cast-body">
+              <span class="tag">2-Hit Armored Enemy</span>
+              <h3>Bronze Automaton Suits</h3>
+              <p>First hit blasts the bronze-and-limestone armor apart and pops out the spirit pilot inside — or smash straight through with Might Grace.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="codex-callout">
+          <div>
+            <h3>Want the Full Lore Bible, Story Beats &amp; Relationship Web?</h3>
+            <p>Browse every character bio, voice direction, trilogy arc, and 17-zone beat sheet inside the interactive Lore Codex.</p>
+          </div>
+          <a href="codex/" class="btn btn-forest">Launch Lore Codex &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="pillars">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="section-kicker">Design &amp; Feel Philosophy</span>
+            <h2>Built Around Crisp Controls &amp; Readable Flow</h2>
+            <p>Tactile 3D platforming rooted in 2D Mario &amp; classic early-2000s action platformers — zero floaty jumps, zero bloated RPG menus.</p>
+          </div>
         </div>
         <div class="cards-3">
           <article class="card">
-            <span class="tag">Protagonist</span>
-            <h3>Hero (Mute Action Lead)</h3>
-            <p>Firstborn youth with long swept ears and dorsal bronze harness. Speaks zero dialogue lines — reacts via subtle brow squints, steady posture, and quiet resolve.</p>
+            <span class="tag">Locomotion &amp; Traversal</span>
+            <h3>Fluid Momentum Toolkit</h3>
+            <p>Instant ground acceleration, asymmetric fall gravity with apex hang-time, crouch-vault Long-Jumps, flush wall ledge-grabs, bounce updrafts, and timed crumbling causeways.</p>
           </article>
           <article class="card">
-            <span class="tag">Wayfinder Companion</span>
-            <h3>Sidekick (Lantern Watchman)</h3>
-            <p>Centuries-old celestial patrol spirit crammed into a boy's cedar-and-ceramic lantern. Crisp tenor cadence; dry situational wit; fierce loyalty disguised as pride.</p>
+            <span class="tag">Three-Grace Resonance</span>
+            <h3>Swift &bull; Radiant &bull; Might</h3>
+            <p>Channel living Grace Wells cleanly without cluttered skill trees: Swift accelerates sprints and leaps, Radiant fires homing light bolts, and Might shatters bronze armor in one blow.</p>
           </article>
           <article class="card">
-            <span class="tag">Hub 1 Allies</span>
-            <h3>Vale Herbalist & Oldest Elder</h3>
-            <p>Practical girl-next-door Relic-mender and weathered village sage guarding First Vale while giants raid northern cedar ridges for bronze and labor.</p>
-          </article>
-          <article class="card">
-            <span class="tag">Act IV Arc</span>
-            <h3>Younger Brother</h3>
-            <p>Tinkerer-inventor abducted to wire the Cloud Spire Grace-Siphon — whose teal scarf scrap still rides Sidekick's cedar arm cuff.</p>
-          </article>
-          <article class="card">
-            <span class="tag">Prophetic Foil</span>
-            <h3>The Scribe-Prophet</h3>
-            <p>Measured, steady seer stationed by First-Age Standing Stones, warning the village to prepare before judgment waters cover the cedar vales.</p>
-          </article>
-          <article class="card">
-            <span class="tag">4 Giant & Construct Bosses</span>
-            <h3>Root-Blight • Ogor • Korah • Arvad</h3>
-            <p>Four multi-phase bosses with dedicated shockwaves, molten sky-drop shadows, frost arena charges, and the dual-mechanic Cloud Spire finale.</p>
+            <span class="tag">Flow State &amp; Boss Sequences</span>
+            <h3>Zero Bullet Sponges</h3>
+            <p>Finite Attack Tokens keep enemy packs readable instead of blindsiding the camera, while all 4 bosses resolve through discrete platforming obstacle sequences and seal breaks.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="gallery">
+    <section id="facts" class="band-alt">
       <div class="wrap">
         <div class="section-head">
-          <h2>UE 5.9 Process & Automated Playtester Gallery</h2>
-          <p>Every layout milestone is verified by an automated Unreal Playtester Bot checking collision grounding, zero Z-fighting, strike lunge limits, Flow telemetry, and fired sound cues.</p>
-        </div>
-        <div class="gallery">
-          <figure class="shot">
-            <img src="assets/hero_longjump.png" alt="Cradle Isle crouch-vault Long-Jump and drop shadow verification" />
-            <figcaption><strong>Cradle Isle — Crouch-Vault Long-Jump</strong>Asymmetric arc physics, grounded drop-shadow tracking, and dual-socket Sidekick lantern orientation.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="assets/first_vale_arch.png" alt="First Vale North Sun-Archway and Gorge Aqueduct" />
-            <figcaption><strong>Hub 1 — The First Vale</strong>Carved Magic-Tech Sun-Archway framing Verdant Gorge Aqueduct and Redrock Canyon obelisks.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="assets/giant_cedars.png" alt="Giant Cedar Woods spiral bark ramps and Hollow Bark Balcony shortcut" />
-            <figcaption><strong>Act I — Giant Cedar Woods</strong>Walkable spiral bark stairs, elevated canopy bridges, and bounce-pad vertical shortcuts.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="assets/stonehearth_basin.png" alt="Stonehearth Crossing hub looking out over Sunken Basin dunes" />
-            <figcaption><strong>Act II — Stonehearth & Sunken Basin</strong>Elevated stone sanctuary opening directly into wide Sun-Skimmer canyon bowls.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="assets/cloud_spire.png" alt="Cloud Spire Boss 4 Arena and Grace-Siphon pedestal" />
-            <figcaption><strong>Act IV Finale — The Cloud Spire</strong>Tri-Grace arena colonnade with Boss 4 Arvad and Younger Brother's Grace-Siphon pedestal.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="assets/combat_strike.png" alt="Combat Courtyard melee sweep verification" />
-            <figcaption><strong>Combat & Mob Archetypes</strong>Crisp hitstop, single-hit readability, Bronze Automaton shatter suits, and Boss/Flow telemetry.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="facts">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Press & Vertical-Slice Fact Sheet</h2>
-          <p>Quick technical reference for reviewers, collaborators, and showcase submissions.</p>
+          <div class="section-head-copy">
+            <span class="section-kicker">Technical Reference</span>
+            <h2>Press &amp; Vertical-Slice Fact Sheet</h2>
+            <p>Key architecture, controls, and automated verification details for reviewers, grant panels, and collaborators.</p>
+          </div>
         </div>
         <table class="fact-table">
           <tbody>
-            <tr><th>Engine</th><td>Unreal Engine 5.9 (C++ gameplay core + deterministic Python world builders & PCG)</td></tr>
-            <tr><th>Genre</th><td>Single-Player 3D Action-Platformer (Third-Person Momentum + Light Magic-Tech Combat)</td></tr>
-            <tr><th>World Aesthetic</th><td>Pure Magic-Tech — Carved Bronze, Sacred Stone, &amp; Celestial/Corrupted Energy</td></tr>
-            <tr><th>Scale & Collectables</th><td>17 Connected Zones (Act I–IV) • 100 Divine Grace • 2,000 Watcher Relics • 112 Spirit Lights</td></tr>
-            <tr><th>Controls (Default)</th><td>Controller-first (`A/X` Jump, `L1` Crouch, `Square` Wide Strike, `Circle` Lunge/Slam, `R2/E` Radiant Bolt, `M` World Atlas) + full Keyboard/Mouse bindings</td></tr>
-            <tr><th>QA Pipeline</th><td>Built-in `UPFHPlaytestBotSubsystem` automated level audit (`0` Z-fighting, `0` floating props, SFX & Flow telemetry reports)</td></tr>
+            <tr><th>Engine &amp; Pipeline</th><td>Unreal Engine 5.9 (C++ gameplay core, Blender 5.3 character/terrain pipelines, and deterministic Python world builders)</td></tr>
+            <tr><th>Genre</th><td>Single-Player 3D Action-Platformer (Third-Person Momentum + Tactile Magic-Tech Melee)</td></tr>
+            <tr><th>World Aesthetic</th><td>Sunlit Pre-Flood Magic-Tech — Carved Limestone, Hammered Bronze, Giant Cedars &amp; Living Grace</td></tr>
+            <tr><th>Scale &amp; Collectables</th><td>17 Connected Zones (Prologue + Acts I–IV) &bull; 100 Divine Grace &bull; 2,000 Watcher Relics &bull; 112 Spirit Lights</td></tr>
+            <tr><th>Default Controls</th><td>Controller-first (<code>A/X</code> Jump, <code>L1/Ctrl</code> Crouch, <code>Square/LMB</code> Wide Sweep, <code>Circle/RMB</code> Lunge/Slam, <code>R2/E</code> Radiant Bolt, <code>M</code> World Atlas) + full Keyboard/Mouse bindings</td></tr>
+            <tr><th>Automated QA</th><td><code>UPFHPlaytestBotSubsystem</code> verifies grounded props, zero Z-fighting, strike lunge limits, SFX triggers, and Flow telemetry across maps</td></tr>
           </tbody>
         </table>
       </div>
@@ -210,6 +321,28 @@
       <a href="https://github.com/sponsors/mr-duyms" target="_blank" rel="noopener">Sponsor</a>
     </div>
   </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <div class="lightbox-top">
+        <span id="lightbox-counter">1 / 1</span>
+        <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close image viewer">&times;</button>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-bottom">
+        <div class="lightbox-info">
+          <h4 id="lightbox-title"></h4>
+          <p id="lightbox-caption"></p>
+        </div>
+        <div class="lightbox-nav">
+          <button type="button" id="lightbox-prev">&larr; Prev</button>
+          <button type="button" id="lightbox-next">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>
