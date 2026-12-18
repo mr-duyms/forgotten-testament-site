@@ -1,0 +1,87 @@
+{
+  "title": "Project Forgotten Testament — Lore Codex & Storybook",
+  "subtitle": "Living Character Bible, Storybook Beats & Knowledge Compendium",
+  "version": "0.9.6",
+  "lastUpdated": "17 Dec 2026",
+  "worldSetting": "100% original fictional mythic-fantasy world paralleling pre-Flood story beats (long-eared Firstborn line, pure Magic-Tech, zero steampunk/gears, zero Greek/Roman god names, zero bullet-sponge bosses [1–3 / 3–6 / 6–9 discrete platformer sequences], and progressive disclosure of Graces & mechanics: Swift Grace ONLY on Cradle Isle -> Radiant in Verdant Gorge -> Mounts in Act II -> Might in Ember Crags -> Tri-Grace in Cloud Spire).",
+  "namingRules": [
+    "Pair rhythm: One name has 1 syllable and the other has 2 syllables (e.g., Jak & Daxter, Ratchet & Clank).",
+    "Familiar modern English ear: Everyday words or names used today — never too funky, foreign, or Hebrew-sounding.",
+    "Wear well aloud: Say them out loud many times before locking.",
+    "Title convention: <Hero> & <Sidekick>: <Context> (stand-ins Hero & Sidekick stay until final lock)."
+  ],
+  "shortlists": {
+    "hero": ["Flint (top pick)", "Cole", "Jude", "Bram", "Rook"],
+    "sidekick": ["Remiel / \"Remy\" (leading)", "Axel (weakened)", "Halo (dropped)"],
+    "titles": [
+      "<Hero> & <Sidekick>: Men of Renown",
+      "<Hero> & <Sidekick>: Before the Waters",
+      "<Hero> & <Sidekick>: Hermon's Shadow"
+    ]
+  },
+  "openQuestions": [
+    {
+      "id": "oq_1",
+      "topic": "Final Game Title",
+      "question": "Which final subtitle under <Hero> & <Sidekick>: <Context>?",
+      "priority": "Low",
+      "notes": "Check Steam & stores once Hero and Sidekick names lock."
+    },
+    {
+      "id": "oq_2",
+      "topic": "Hero & Sidekick Final Names",
+      "question": "Lock Flint & Remy (Remiel) or pick another 1-syllable + 2-syllable duo?",
+      "priority": "Low",
+      "notes": "Stand-ins Hero & Sidekick work cleanly across docs and UE 5.9 for now."
+    },
+    {
+      "id": "oq_13",
+      "topic": "Game 1 Fading Watcher Name",
+      "question": "Name the Escaped Fallen Watcher driving Game 1's Grace-siphoning raids.",
+      "priority": "Medium",
+      "notes": "Can come from 1 Enoch's Watcher list (e.g., Kokabiel, Baraqiel, Tamiel, Ramiel) or be an original name fitting naming rules."
+    },
+    {
+      "id": "oq_16",
+      "topic": "Hero Melee Weapon Pick (Resolved)",
+      "question": "Locked: The Canopy Chime-Hook (Giant-Cedar Climber's Bronze Hook-Mallet).",
+      "priority": "Resolved",
+      "notes": "Resolved 17 Dec 2026: Asymmetric hammered-bronze hook-mallet & carved cedar climbing tool inlaid by Younger Brother with an alabaster wind-whistle stone so mute Hero can chime across valleys and channel Grace Wells (concept: art/concept/07a_hero_weapon_canopy_chime_hook_FINAL.jpg)."
+    },
+    {
+      "id": "oq_17",
+      "topic": "Collectable Display Polish",
+      "question": "Final display-name polish for Watcher Relics and Ancient Life-Herbs?",
+      "priority": "Low",
+      "notes": "Mechanics and lore are locked."
+    },
+    {
+      "id": "oq_18",
+      "topic": "Younger Brother Game 3 Fate",
+      "question": "Does the Watcher-corrupted younger brother find redemption or suffer a tragic fall in Game 3?",
+      "priority": "Medium",
+      "notes": "Taken in Game 1 for his Firstborn Grace affinity & craft skill; returns as main antagonist in Game 2."
+    },
+    {
+      "id": "oq_19",
+      "topic": "Original Place & Mentor Names",
+      "question": "Original fictional names for The First Vale, Watcher's Peak, Scribe-Prophet, Oldest Elder, and Ark-Builder?",
+      "priority": "Low",
+      "notes": "Keeping stand-in titles for now so story beats stay parallel without literal Old Testament names."
+    },
+    {
+      "id": "oq_20",
+      "topic": "Original Patriarch & Bloodline Names",
+      "question": "Pick original non-Hebrew fictional names for the First Man and ancient blessed-line patriarchs (replacing literal biblical names)?",
+      "priority": "Low",
+      "notes": "Long swept ears visibly mark the pure blessed line in-game; medium ears mark partial heritage (Love Interest); normal/smaller ears mark everyday folk."
+    },
+    {
+      "id": "oq_21",
+      "topic": "Hero Visual Style Refinement Gate",
+      "question": "What visual details on Hero (01_hero_v07_FINAL.png) should be refined first before building out the rest of the cast's character designs?",
+      "priority": "High",
+      "notes": "Hero is mute and stoic in Game 1; lock his refined style first before generating remaining cast concept sheets."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Forgotten Testament — Lore Codex &amp; Storybook</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner hidden">
+    <span><strong>Offline file:// mode:</strong> Live saving to JSON requires running the local server. Double-click <code>Open_Codex.cmd</code> in <code>ProjectForgottenTestament</code>.</span>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="crest" aria-hidden="true">
+        <span class="crest-ring"></span>
+        <span class="crest-core"></span>
+      </div>
+      <div>
+        <h1 id="codex-title">Project Forgotten Testament</h1>
+        <p id="codex-subtitle">Lore Codex &amp; Living Storybook</p>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="search-wrap">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search characters, beats, lore, quotes..."
+          aria-label="Search codex"
+        />
+      </div>
+
+      <div class="pill-group" role="group" aria-label="Game filter">
+        <button class="pill active" data-game-filter="All">All</button>
+        <button class="pill" data-game-filter="Game 1">Game 1</button>
+        <button class="pill" data-game-filter="Game 2">Game 2</button>
+        <button class="pill" data-game-filter="Game 3">Game 3</button>
+      </div>
+
+      <select id="status-filter" class="select-control" aria-label="Status filter">
+        <option value="All">All Statuses</option>
+        <option value="Locked">Locked</option>
+        <option value="Draft">Draft</option>
+        <option value="Proposal">Proposal</option>
+      </select>
+
+      <a class="btn btn-ghost" href="../">&larr; Showcase</a>
+      <button id="btn-new-entry" class="btn btn-bronze">+ New Entry</button>
+      <a id="btn-export-md" class="btn btn-ghost" href="/api/export-markdown" download="Forgotten_Testament_Storybook.md">Export .md</a>
+      <div id="save-indicator" class="save-indicator" aria-live="polite">Synced</div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="nav-rail" aria-label="Codex sections">
+      <button class="nav-item active" data-tab="characters">
+        <span class="nav-label">Characters</span>
+        <span id="count-characters" class="nav-count">0</span>
+      </button>
+      <button class="nav-item" data-tab="storybook">
+        <span class="nav-label">Storybook &amp; Beats</span>
+        <span id="count-storybook" class="nav-count">0</span>
+      </button>
+      <button class="nav-item" data-tab="world">
+        <span class="nav-label">World &amp; Biomes</span>
+        <span id="count-world" class="nav-count">0</span>
+      </button>
+      <button class="nav-item" data-tab="lore">
+        <span class="nav-label">Lore &amp; Creatures</span>
+        <span id="count-lore" class="nav-count">0</span>
+      </button>
+      <button class="nav-item" data-tab="relationships">
+        <span class="nav-label">Relationship Web</span>
+        <span id="count-relationships" class="nav-count">0</span>
+      </button>
+      <button class="nav-item" data-tab="threads">
+        <span class="nav-label">Open Threads</span>
+        <span id="count-threads" class="nav-count">0</span>
+      </button>
+
+      <div class="rail-footer">
+        <div class="rail-rule-card">
+          <h3>World Compass</h3>
+          <p id="world-setting-blurb">100% original First-Age mythic fantasy. Pure Magic-Tech (bronze &amp; stone, zero gears/steam).</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <section id="browser-pane" class="browser-pane" aria-label="Entries list"></section>
+      <section id="detail-pane" class="detail-pane" aria-label="Entry inspector"></section>
+    </main>
+  </div>
+
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modal-title">Add New Codex Entry</h2>
+        <button id="modal-close" class="btn-icon" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="new-entry-form" class="modal-body"></form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

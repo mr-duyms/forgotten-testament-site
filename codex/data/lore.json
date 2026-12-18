@@ -1,0 +1,152 @@
+[
+  {
+    "id": "lore_fading_grace",
+    "title": "The Fading Grace & The Fallen Watchers",
+    "category": "Core Mythos",
+    "unlockBeat": "beat_g1_02",
+    "relatedCharacters": ["char_fallen_watcher_g1", "char_sidekick", "char_scribe_prophet"],
+    "summary": "Why Game 1's antagonist is stripping the world of Divine Grace and Watcher Relics.",
+    "body": "Celestial Watchers do not generate eternal light on their own—their radiance is sustained by unbroken communion with the Creator. By breaking their heavenly station and mingling with earthly mortals, the fallen Watchers severed that source. Like embers pulled from a hearth, their Grace slowly leaks away. Game 1's Escaped Watcher is terrified of dimming to cold ash and facing heaven's prison; his entire campaign of terror is a desperate scramble to scavenge floating Divine Grace, hoard Watcher Relics, and force Hero's Firstborn younger brother to engineer a forbidden Grace-Siphon.",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_divine_grace",
+    "title": "Divine Grace & Grace Wells",
+    "category": "Magic & Mechanics",
+    "unlockBeat": "beat_g1_01",
+    "relatedCharacters": ["char_sidekick", "char_hero"],
+    "summary": "Rare angelic fuel for Sidekick gate-bursts plus progressively disclosed Swift, Radiant, and Might Grace states for Hero—zero upgrade trees.",
+    "body": "Divine Grace is pure angelic power captured inside hovering carved-stone and hammered-bronze reliquary orbs. Rather than bloating the game with permanent skill trees, Sidekick channels collected Divine Grace at key barriers to unleash temporary angelic bursts that raise bridges and unlock new Open Corridors. Separately, localized Grace Wells let Hero briefly channel elemental celestial surges thanks to his Firstborn bloodline, unfolding progressively across the world:\n\n- Swift Grace (Cradle Isle onward — ONLY Grace on the tutorial island): Coastal and canopy wind-light boosting speed, jump reach, and Relic pull.\n- Radiant Grace (Verdant Gorge onward): Sanctuary light firing temporary Radiant Light Bolts through the Canopy Chime-Hook's inlaid alabaster core at distant seals and targets.\n- Might Grace (Ember Crags onward): Deep hearth-fire empowering charged Canopy Chime-Hook strikes to shatter heavy armor and seals in one hit.\n- Tri-Grace Convergence (The Cloud Spire): All three Grace streams burn side-by-side in the final citadel.",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_watcher_relics",
+    "title": "Watcher Relics",
+    "category": "World & Economy",
+    "unlockBeat": "beat_g1_03",
+    "relatedCharacters": ["char_relic_trader", "char_love_interest", "char_fallen_watcher_g1"],
+    "summary": "Carved golden-bronze astrolabe rings floating openly along platforming arcs—no crates, no stealing.",
+    "body": "Scattered during the sky raid and mined from ancient sites, Watcher Relics are thick carved-bronze medallions cradling turquoise crystal cores. They hover openly along jump arcs (there are zero destructible crates in the game). Tier 1 and Tier 2 mobs actively hunt and guard them on the Fading Watcher's orders, while Hero can trade recovered Relics cleanly with the Earth-Spirit Collector or bring them to Love Interest's mending bench to unlock Knowledge entries.",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_firstborn_line",
+    "title": "The Blessed Bloodline & The Mark of Long Ears",
+    "category": "Core Mythos",
+    "unlockBeat": "beat_g1_04",
+    "relatedCharacters": ["char_hero", "char_brother", "char_love_interest", "char_scribe_prophet", "char_oldest_elder", "char_ark_builder"],
+    "summary": "Ear length reveals heritage: full long swept ears mark the Firstborn covenant line, medium ears mark partial blood, and normal ears mark ordinary folk.",
+    "body": "In this world, ear length is the visible sign of the First Man's blessed covenant bloodline (parallel to the ancient righteous patriarchs, carried under original fictional names). Three distinct tiers shape daily life:\n\n1. Full Long Swept Ears (Pure Firstborn Line): Hero, his younger brother, the Scribe-Prophet, the Oldest Elder, and the Ark-Builder. Their blood harmonizes naturally with pure Grace Wells without corruption—which is why the Fading Watcher abducted the younger brother to tune his Grace-Siphon.\n2. Somewhat Long / Medium Tapered Ears (Partial Blessed Heritage): Folk like Love Interest who carry a trace of the blessed line. While they do not channel raw Grace Wells in battle, their partial heritage shields them from Watcher taint—letting Love Interest safely handle, clean, and mend Watcher Relics and tend Ancient Life-Herbs.\n3. Normal / Smaller Ears (Ordinary Folk): Everyday valley inhabitants who cannot touch raw Watcher Relics or Grace Wells safely and rely on Firstborn guardians to clear corruption.",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_magic_tech",
+    "title": "Pure Magic-Tech (Zero Steampunk)",
+    "category": "World Rules",
+    "unlockBeat": "beat_g1_06",
+    "relatedCharacters": ["char_sidekick", "char_fallen_watcher_g1", "char_brother"],
+    "summary": "Hammered bronze, sacred basalt, and glowing rune-energy—never gears, rivets, steam, or furnaces.",
+    "body": "All ancient devices in Project Forgotten Testament run on Magic-Tech: carved and cast hammered bronze inlaid with sacred stone and powered by luminous celestial or corrupted rune-seams. There are no clockwork gears, rivets, exhaust pipes, or coal furnaces anywhere in the world. Even Sidekick's Wayfinder-Lantern torso is a smooth alabaster-ceramic and bronze vessel balanced around a swirling celestial core.",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_life_herbs",
+    "title": "Ancient Life-Herbs",
+    "category": "World & Mechanics",
+    "unlockBeat": "beat_g1_02",
+    "relatedCharacters": ["char_love_interest", "char_oldest_elder", "char_hero"],
+    "summary": "First-Garden-descended three-leaf healing sprigs that restore Hero's 3-hit health.",
+    "body": "Vibrant emerald three-leaf sprigs glowing with golden dew, descended from the First Garden. As the villagers say, 'our ancestors ate these and it helped them stay healthy for centuries.' Tended carefully in The First Vale by Love Interest and growing wild along sunlit cliffs, each Ancient Life-Herb restores a hit in Hero's classic 3-hit health system.",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_giant_trees",
+    "title": "The Giant Trees & Prophecy of the Garden",
+    "category": "Core Mythos",
+    "unlockBeat": "beat_g1_04",
+    "relatedCharacters": ["char_scribe_prophet", "char_arvad", "char_ark_builder"],
+    "summary": "Colossal First-Age trees felled across the trilogy until only one tree with three shoots remains.",
+    "body": "Inspired by the Book of Giants (4Q530), sky-high Giant Cedars anchor the world's skyline and provide vertical canopy platforming routes. Across the trilogy, giant kings fell them to feed bronze forges and build towers so the landscape grows visibly barer from Game 1 to Game 3—culminating in the giants' prophetic dream of a chopped-down garden where only one tree with three shoots survives the coming Flood.",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_enemies_tier1_2",
+    "title": "Corrupted Fairy-Kin & Bronze Automaton Suits (Tier 1 & 2)",
+    "category": "Creatures & Enemies",
+    "unlockBeat": "beat_g1_03",
+    "relatedCharacters": ["char_fallen_watcher_g1", "char_hero", "char_sidekick"],
+    "summary": "Wing-eared First-Age spirit-critters whose real magic drained away when they followed the Watchers—becoming heavy, ground-bound 1-hit brawlers and 2-hit bronze-suited patrols.",
+    "body": "These knee-high critters began as the exact same plump, non-human First-Age owl-moth spirit-critters who flutter around The First Vale—sharing the same pear-shaped frame, smooth owl-like face-disc, and massive swept wing-ears. When the rebel Watchers fell, this faction chose to follow the Watchers instead of the Creator. Severed from the Creator's light, their real magic drained away: their radiant ivory-and-mint fur dried into matte smoky charcoal-grey hide etched with dim sputtering orange-amber cracks; their lifted feathered wing-ears shriveled into heavy, ragged, grounded dark-slate ear-fins (no longer able to fly); their smooth face-disc cracked into an angry scowling stone brow with bright glowing amber eyes; their emerald moss ruff vanished beneath a heavy, crooked, cracked hammered-bronze Watcher yoke-collar resting around their shoulders; and their nimble paws bulked into oversized three-clawed brawler fists and a stubby thorny tail. Tier 1 Corrupted Fairy-Kin swarm every Open Corridor to snatch floating Watcher Relics and Divine Grace for the Fading Watcher (1 hit cleanly 'poofs' the dark corruption into sparks—guilt-free). Because losing true magic left them fragile, Tier 2 enemies pilot a people-sized (~1.55–1.65 m) hollow, brittle Magic-Tech Relic-Walker exo-frame crafted from cracked cream alabaster-ceramic and thin hammered-bronze struts with an open rib-cage exposing a fragile glowing amber crystal core (immediately readable as 1-hit shatterable: Hit 1 explodes the relic frame like pottery, dropping the tiny scrambling Tier 1 critter out for Hit 2). Heavier fortress-plated Bronze Juggernaut variants also appear in late-game Ember Crags encounters where Might Grace or Ground Slam is required to crack their thick bronze shells.",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_uncorrupted_fae",
+    "title": "Loyal Fairy-Kin (The Uncorrupted Tandem)",
+    "category": "Creatures & Enemies",
+    "unlockBeat": "beat_g1_02",
+    "relatedCharacters": ["char_love_interest", "char_sidekick", "char_hero"],
+    "summary": "Faithful, buoyant non-human First-Age spirit-critters who stayed loyal to the Creator—tending Ancient Life-Herbs and signaling hidden Spirit Lights.",
+    "body": "Just as the celestial Watchers split between loyal guardians like Sidekick and fallen rebels like the Fading Watcher, the world's small spirit-critters split too. Those who stayed faithful to the Creator kept their effortless buoyant magic: plump pear-shaped ivory-cream and mint-turquoise fur etched with luminous turquoise markings, a smooth serene sculpted ivory owl-like face-disc with bright turquoise eyes, massive radiant feathered wing-ears lifted wide for fluttering, a lush emerald moss-feather neck ruff, padded three-toed paws, and a bouncy curled tail tipped with a glowing turquoise light-seed bud. Around Cradle Isle and The First Vale, Loyal Fairy-Kin help Love Interest tend the Ancient Life-Herb beds, flutter peacefully beside Standing Stones, and chime softly near hidden Spirit Lights—standing as a living mirror of what their heavy, grounded, bronze-collared corrupted cousins gave up.",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_enemies_tier3_4",
+    "title": "Nephilim, Giant Kings & Folk Echoes",
+    "category": "Creatures & Enemies",
+    "unlockBeat": "beat_g1_05",
+    "relatedCharacters": ["char_arvad", "char_relic_trader", "char_fallen_watcher_g1"],
+    "summary": "Three Watcher-linked origins explain giants, earth gnomes, water spirits, and later world myths.",
+    "body": "Every creature traces to three pre-Flood sources: (1) Watcher bloodlines (Nephilim giant kings, frost jötnar, trolls), (2) Forbidden arts (enchantment-twisted beasts and awakened water/wind spirits), and (3) The Deep Earth stirred up by Watcher mining (friendly or tricky gnomes, dwarves, kobolds). Later European and Greek folktales remember distorted echoes of these pre-Flood beings—while no pagan god names ever appear in-game. In combat, Nephilim mini-bosses, Giant Kings, and Fallen Watchers are never bullet sponges: they are defeated through discrete platformer sequences (1–3, 3–6, or up to 6–9 shattered Binding Seals).",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_sky_raid",
+    "title": "The War in the Sky (The Binding Raid)",
+    "category": "Core Mythos",
+    "unlockBeat": "beat_g1_01",
+    "relatedCharacters": ["char_sidekick", "char_fallen_watcher_g1", "char_scribe_prophet"],
+    "summary": "The heavenly raid that shattered The Cloud Spire, stranded Sidekick in a lantern, and loosed Game 1's villain.",
+    "body": "During the great sky-binding raid, celestial archangels descended to bind the rebel Watchers who corrupted the earth. During the assault on a floating bronze-and-marble citadel, Sidekick's squad clashed with a desperate fallen brother. Wounded in freefall, Sidekick crashed onto Cradle Isle inside a boy's cobbled Wayfinder-Lantern while the Escaped Watcher slammed into the peaks—launching Game 1's twin hunts.",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_mockery_creations",
+    "title": "The Mockery-Spawn (Antagonist's Evil Creations — Tier 1 & 2)",
+    "category": "Creatures & Enemies",
+    "unlockBeat": "beat_g1_06",
+    "relatedCharacters": ["char_fallen_watcher_g1", "char_hero", "char_sidekick", "char_scribe_prophet"],
+    "summary": "Unambiguously evil 1-hit and 2-hit abominations forged directly by the Fading Watcher to mock the Creator and defile His creation.",
+    "body": "Unlike the Corrupted Fairy-Kin—who were living creatures seduced into serving the Watchers—the Mockery-Spawn are pure evil artificial constructs sculpted directly by the Fading Watcher inside the Ember Crags and Cloud Spire. Forged out of blackened volcanic basalt, dead cedar ash, tarnished bronze, and spoiled Grace sparks, each construct is a cruel, twisted parody of living wings and sacred angelic form meant to mock the Creator and defile the land. They fight in the same clean 1-hit and 2-hit loop with zero gore:\n\n- Tier 1 (1-Hit — Mockery-Wretch): Wicked, jagged obsidian-and-bronze parody-beast with crooked stone wing-blades, a fractured false halo, and searing violet emissive eyes; 1 hammer hit shatters it cleanly into ash and sparks.\n- Tier 2 (2-Hit — Defiler-Idol): Heavy segmented profane bronze-and-obsidian false-angelic shell housing a malignant core/wretch inside; Hit 1 blasts apart the mocking idol plates, Hit 2 destroys the evil core within.",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_boss_philosophy",
+    "title": "Boss Encounters: Platformer Sequences (Zero Bullet Sponges)",
+    "category": "World Rules",
+    "unlockBeat": "beat_g1_05",
+    "relatedCharacters": ["char_hero", "char_sidekick", "char_arvad", "char_fallen_watcher_g1"],
+    "summary": "Zero bullet sponges—bosses fall in discrete 1–3, 3–6, or 6–9 hits earned by clearing jump, crouch, dodge, and platforming sequences to shatter Binding Seals within timed punish windows.",
+    "body": "In Project Forgotten Testament, bosses are never bullet-sponge HP bars or DPS grinds. Cast Magic-Tech bronze plates and stolen Watcher Binding Seals deflect reckless swings, so Hero fights in the Firstborn David-and-Goliath tradition—outmaneuvering prideful giants and fallen Watchers until they overextend:\n\n- Discrete Hit Ladder: Tier 3 mini-bosses fall in 1–3 hits, Tier 4 regional bosses fall in 3–6 hits, and multi-stage climax bosses fall in up to 6–9 hits. Every landed strike shatters a visible Binding Seal or phase crystal.\n- Platformer Obstacle Mix -> Timed Punish -> Immediate Next Sequence: Each boss phase demands a readable mix of Hero's traversal kit—Jump / Double-Jump over low shockwaves, Crouch / Duck-Under high sweeping strikes, Dodge / Roll / Long-Jump past boulder drops and charges, and Climb / Ledge-Grab / Grace Well triggers. Clearing the pattern cracks open a glowing Binding Seal for a brief timeframe; landing 1 decisive hit inside that window shatters the seal and immediately launches the next escalated sequence (missing the window cleanly loops the sequence instead of turning into a slugfest).",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_progressive_disclosure",
+    "title": "Progressive Disclosure: Graces & Mechanics Rollout",
+    "category": "World Rules",
+    "unlockBeat": "beat_g1_01",
+    "relatedCharacters": ["char_hero", "char_sidekick", "char_scribe_prophet"],
+    "summary": "Never front-load powers on the tutorial island: Cradle Isle has Swift Grace ONLY -> Radiant Grace debuts in Verdant Gorge -> Mounts in Act II -> Might Grace debuts in Ember Crags -> Tri-Grace converges in The Cloud Spire.",
+    "body": "Graces and traversal/combat mechanics roll out progressively so early play stays crisp and late biomes keep introducing fresh mastery:\n\n1. Prologue (Cradle Isle): Swift Grace ONLY (zero Might or Radiant Wells)—keeps focus on run, jump, double jump, crouch-vault, ledge grab, melee, 3-hit Life-Herbs, and learning how one Grace Well works.\n2. Early Act I (The First Vale -> Sunlit Shore -> Giant Cedar Woods): Swift Grace mastery across coastal runs and vertical cedar canopies, plus hub Relic trading, Spirit Trials, and Tier 2 Bronze Suits.\n3. Late Act I (The Verdant Gorge + Boss 1): Radiant Grace debuts (temporary Radiant Light Bolts for canyon switches, aerial targets, and boss weak points).\n4. Act II (Redrock -> Stonehearth -> Sunken Basin -> Reed Marshes -> Sunken Sanctum): Graces hold at Swift + Radiant while rideable Mounts (Sun-Skimmer, High-Strider), bounce/spike vaults, and Defiler-Idols take center stage.\n5. Act III (Basalt Conduit -> Highwatch -> Ember Crags -> Frost Ridge -> Barrow Caverns): Might Grace debuts in The Ember Crags (1-hit charged Canopy Chime-Hook shattering on heavy armor and cracked seals).\n6. Act IV Finale (Stormcrest -> The Cloud Spire + Boss 4): Tri-Grace Convergence (Swift, Radiant, and Might Wells burning side-by-side in the Grand Citadel Arena).\n\nIn-universe, Swift Grace surfaces along sunlit coasts, Radiant Grace pools in Watcher-contested canyon sanctuaries, and Might Grace surges from volcanic basalt. (Dev test gym L_Gym_Movement retains all three Wells side-by-side for tuning.)",
+    "status": "Locked"
+  },
+  {
+    "id": "lore_canopy_chime_hook",
+    "title": "The Canopy Chime-Hook & Hero's Trade",
+    "category": "Core Mythos",
+    "unlockBeat": "beat_g1_01",
+    "relatedCharacters": ["char_hero", "char_brother", "char_love_interest", "char_sidekick"],
+    "summary": "Hero's pre-raid life as a High-Canopy Runner in the Giant Cedars—and why his asymmetric bronze hook-mallet doubles as a mute signal horn.",
+    "body": "Before the sky raid, Hero worked as The First Vale's High-Canopy Runner, free-climbing the 300-meter Giant Cedars to harvest sky-level Ancient Life-Herbs for Love Interest's garden, gather hardened resin, and watch the northern mountain ridges for giant raids. Every part of his gear comes from that trade: linen forearm wraps against bark burn, shin-strapped sandals for gripping cedar ridges, and a cross-chest harness with a dorsal bronze climbing ring (onto which Sidekick's Wayfinder-Lantern later snaps).\n\nHis signature tool—The Canopy Chime-Hook—is an asymmetric carved-cedar and hammered antique-bronze hook-mallet: a beveled octagonal bronze mallet face for driving cedar climbing pegs (and shattering bronze armor or Boss Binding Seals in combat), paired with a thick, blunt curved bronze bark-pry hook for cleaves and lunges. Shortly before the raid, Younger Brother inlaid a pale alabaster Wayfinder stone carved with a wind-whistle flute slot and turquoise rune grooves into the center of the head—matching Sidekick's lantern craft. Swinging it fast overhead lets mute Hero send a warm wind-horn chime across the valley to signal his brother or warn the village, and in combat channels Swift, Radiant, and Might Grace.",
+    "status": "Locked"
+  }
+]
