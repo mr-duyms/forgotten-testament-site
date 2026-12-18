@@ -22,7 +22,20 @@
         </svg>
         <span>Forgotten Testament</span>
       </a>
-      <nav class="nav" aria-label="Primary navigation">
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav id="primary-nav" class="nav" aria-label="Primary navigation">
         <a href="#devlog">Progress Devlog</a>
         <a href="#atlas">17-Zone Atlas</a>
         <a href="#cast">Cast &amp; Bestiary</a>
@@ -33,6 +46,7 @@
       </nav>
     </div>
   </header>
+  <div id="nav-backdrop" class="nav-backdrop" hidden></div>
 
   <main id="top">
     <section class="hero">

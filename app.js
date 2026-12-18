@@ -377,9 +377,66 @@ mapToggleBtns.forEach((btn) => {
   });
 });
 
+/* ---------------- MOBILE NAVIGATION ---------------- */
+
+const navToggleEl = document.getElementById("nav-toggle");
+const primaryNavEl = document.getElementById("primary-nav");
+const navBackdropEl = document.getElementById("nav-backdrop");
+const lightboxEl = document.getElementById("lightbox");
+let mobileNavOpen = false;
+
+function syncBodyScrollLock() {
+  const lbOpen = lightboxEl ? lightboxEl.classList.contains("open") : false;
+  document.body.style.overflow = mobileNavOpen || lbOpen ? "hidden" : "";
+}
+
+function setMobileNavOpen(open, { returnFocus = false } = {}) {
+  if (!navToggleEl || !primaryNavEl) return;
+  mobileNavOpen = Boolean(open);
+  primaryNavEl.classList.toggle("is-open", mobileNavOpen);
+  navToggleEl.classList.toggle("is-open", mobileNavOpen);
+  navToggleEl.setAttribute("aria-expanded", String(mobileNavOpen));
+  navToggleEl.setAttribute(
+    "aria-label",
+    mobileNavOpen ? "Close navigation menu" : "Open navigation menu"
+  );
+  if (navBackdropEl) {
+    navBackdropEl.hidden = !mobileNavOpen;
+  }
+  syncBodyScrollLock();
+  if (!mobileNavOpen && returnFocus) {
+    navToggleEl.focus();
+  }
+}
+
+if (navToggleEl && primaryNavEl) {
+  navToggleEl.addEventListener("click", () => {
+    setMobileNavOpen(!mobileNavOpen);
+  });
+
+  if (navBackdropEl) {
+    navBackdropEl.addEventListener("click", () => setMobileNavOpen(false));
+  }
+
+  primaryNavEl.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => setMobileNavOpen(false));
+  });
+
+  const desktopMq = window.matchMedia("(min-width: 881px)");
+  const handleDesktopChange = (e) => {
+    if (e.matches && mobileNavOpen) {
+      setMobileNavOpen(false);
+    }
+  };
+  if (desktopMq.addEventListener) {
+    desktopMq.addEventListener("change", handleDesktopChange);
+  } else if (desktopMq.addListener) {
+    desktopMq.addListener(handleDesktopChange);
+  }
+}
+
 /* ---------------- LIGHTBOX VIEWER ---------------- */
 
-const lightboxEl = document.getElementById("lightbox");
 const lbImg = document.getElementById("lightbox-img");
 const lbTitle = document.getElementById("lightbox-title");
 const lbCaption = document.getElementById("lightbox-caption");
@@ -401,12 +458,12 @@ function showLightboxAt(index) {
   lbCaption.textContent = item.caption;
   lbCounter.textContent = `${galleryIndex + 1} / ${galleryItems.length}`;
   lightboxEl.classList.add("open");
-  document.body.style.overflow = "hidden";
+  syncBodyScrollLock();
 }
 
 function closeLightbox() {
   lightboxEl.classList.remove("open");
-  document.body.style.overflow = "";
+  syncBodyScrollLock();
 }
 
 function bindLightboxTriggers() {
@@ -428,6 +485,10 @@ lightboxEl.addEventListener("click", (e) => {
   if (e.target === lightboxEl) closeLightbox();
 });
 document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && mobileNavOpen && !lightboxEl.classList.contains("open")) {
+    setMobileNavOpen(false, { returnFocus: true });
+    return;
+  }
   if (!lightboxEl.classList.contains("open")) return;
   if (e.key === "Escape") closeLightbox();
   if (e.key === "ArrowLeft") showLightboxAt(galleryIndex - 1);
